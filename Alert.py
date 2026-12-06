@@ -29,7 +29,7 @@ def calc_rsi(series, period=14):
     return 100 - (100 / (1 + rs))
 
 for name, ticker in INDICES.items():
-    df = yf.download(ticker, period="60d", interval="15m", progress=False)
+    df = yf.download(ticker, period="60d", interval="5m", progress=False)
     if df.empty or len(df) < 205:
         continue
 
