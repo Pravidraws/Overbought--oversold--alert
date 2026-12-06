@@ -2,7 +2,7 @@ name: NSE 15m RSI Alert
 
 on:
   schedule:
-    # Runs every 15 mins during NSE market hours (Mon-Fri, 9:15 AM - 3:30 PM IST)
+    # Runs every 5 mins during NSE market hours (Mon-Fri, 9:15 AM - 3:30 PM IST)
     - cron: '*/5 3-10 * * 1-5'
   workflow_dispatch: # Allows manual testing anytime
 
