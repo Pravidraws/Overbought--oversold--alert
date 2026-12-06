@@ -1,4 +1,4 @@
-name: NSE 15m RSI Alert
+name: NSE 5m RSI Alert
 
 on:
   schedule:
