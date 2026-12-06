@@ -43,8 +43,8 @@ for name, ticker in INDICES.items():
 
     # 1. Oversold in Uptrend: Close > 200 EMA & RSI crossed below 30
     if curr_close > curr_ema and prev_rsi >= 30 and curr_rsi < 30:
-        send_telegram(f"🟢 *OVERSOLD (UPTREND)*\n*{name}* (15m)\nPrice: {curr_close:.2f} (> 200 EMA: {curr_ema:.2f})\nRSI(14): {curr_rsi:.2f}")
+        send_telegram(f"🟢 *OVERSOLD (UPTREND)*\n*{name}* (5m)\nPrice: {curr_close:.2f} (> 200 EMA: {curr_ema:.2f})\nRSI(14): {curr_rsi:.2f}")
 
     # 2. Overbought in Downtrend: Close < 200 EMA & RSI crossed above 80
     elif curr_close < curr_ema and prev_rsi <= 80 and curr_rsi > 80:
-        send_telegram(f"🔴 *OVERBOUGHT (DOWNTREND)*\n*{name}* (15m)\nPrice: {curr_close:.2f} (< 200 EMA: {curr_ema:.2f})\nRSI(14): {curr_rsi:.2f}")
+        send_telegram(f"🔴 *OVERBOUGHT (DOWNTREND)*\n*{name}* (5m)\nPrice: {curr_close:.2f} (< 200 EMA: {curr_ema:.2f})\nRSI(14): {curr_rsi:.2f}")
